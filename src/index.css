@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Now Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Instrument Serif", ui-serif, Georgia, serif;
+  --color-adv-black: #281912;
+  --color-adv-green: #C09A6A;
+  --color-adv-green-light: #D4B283;
+  --color-adv-gray: #3a271d;
+  --color-adv-border: rgba(255, 255, 255, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-adv-black);
+  color: white;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Hide scrollbar for clean look in grid */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Cascading Title Animation Styles */
+.title-line {
+  overflow: hidden;
+  display: block;
+  padding: 0.2em 0;
+  margin: -0.2em 0;
+}
+.title-line > span {
+  display: inline-block;
+  transform: translateY(120%);
+  will-change: transform;
+}

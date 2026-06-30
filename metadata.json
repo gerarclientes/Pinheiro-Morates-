@@ -1,0 +1,6 @@
+{
+  "name": "Advocacy",
+  "description": "A dynamic advocacy firm dedicated to driving meaningful change.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
